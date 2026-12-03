@@ -1,0 +1,1053 @@
+/* =========================
+   GLOBAL
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f1f4f8;
+    color: #222;
+}
+
+
+/* =========================
+   TEAM PAGE
+========================= */
+
+.team-page {
+    min-height: 100vh;
+    padding: 70px 7%;
+}
+
+.team-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.small-heading {
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    color: #163b5c;
+    margin-bottom: 10px;
+}
+
+.team-header h1 {
+    font-size: 46px;
+    color: #111;
+    margin-bottom: 15px;
+}
+
+.header-line {
+    width: 70px;
+    height: 4px;
+    background: #163b5c;
+    border-radius: 5px;
+    margin: auto;
+}
+
+.team-subtitle {
+    margin-top: 18px;
+    color: #66717c;
+    font-size: 16px;
+}
+
+
+/* =========================
+   TEAM CARDS
+========================= */
+
+.team-container {
+    max-width: 1250px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.team-card {
+    background: white;
+    border-radius: 18px;
+    padding: 25px 20px 30px;
+    text-align: center;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.09);
+
+    transition: 0.3s ease;
+}
+
+.team-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.14);
+}
+
+
+/* CARD PHOTO */
+
+.card-photo {
+    width: 170px;
+    height: 170px;
+
+    margin: 0 auto 20px;
+
+    border-radius: 50%;
+
+    overflow: hidden;
+
+    border: 5px solid #eef1f4;
+}
+
+.card-photo img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+}
+
+
+/* CARD NAME */
+
+.team-card h2 {
+    font-size: 21px;
+    margin-bottom: 20px;
+    color: #222;
+}
+
+
+/* VIEW PROFILE BUTTON */
+
+.view-profile-button {
+    border: none;
+
+    background: #163b5c;
+    color: white;
+
+    padding: 11px 25px;
+
+    border-radius: 25px;
+
+    font-size: 14px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.view-profile-button:hover {
+    background: #244f73;
+    transform: translateY(-2px);
+}
+
+
+/* =========================
+   PROFILE PAGE
+========================= */
+
+.profile-page {
+    display: none;
+
+    min-height: 100vh;
+
+    padding: 70px 10%;
+}
+
+
+/* PROFILE CARD */
+
+.profile-container {
+    max-width: 1000px;
+
+    margin: auto;
+
+    background: white;
+
+    padding: 60px;
+
+    border-radius: 20px;
+
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.10);
+
+    text-align: center;
+}
+
+
+/* PROFILE PHOTO */
+
+.profile-main-photo {
+    width: 240px;
+    height: 240px;
+
+    border-radius: 50%;
+
+    object-fit: cover;
+
+    border: 7px solid #f0f2f4;
+
+    margin-bottom: 25px;
+}
+
+
+/* PROFILE NAME */
+
+.profile-container h1 {
+    font-size: 40px;
+
+    color: #111;
+
+    margin-bottom: 15px;
+}
+
+
+/* PROFILE LINE */
+
+.profile-line {
+    width: 70px;
+    height: 4px;
+
+    background: #163b5c;
+
+    border-radius: 5px;
+
+    margin: 0 auto 30px;
+}
+
+
+/* ABOUT */
+
+.profile-container h2 {
+    font-size: 25px;
+
+    margin-bottom: 15px;
+
+    color: #163b5c;
+}
+
+.profile-description {
+    max-width: 700px;
+
+    margin: auto;
+
+    font-size: 17px;
+
+    line-height: 1.8;
+
+    color: #555;
+
+    margin-bottom: 40px;
+}
+
+
+/* PROFILE BUTTONS */
+
+.profile-buttons {
+    display: flex;
+
+    justify-content: center;
+
+    gap: 15px;
+
+    flex-wrap: wrap;
+
+    margin-bottom: 35px;
+}
+
+.profile-buttons button {
+    padding: 13px 32px;
+
+    border: none;
+
+    border-radius: 25px;
+
+    background: #163b5c;
+
+    color: white;
+
+    font-size: 14px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.profile-buttons button:hover {
+    background: #244f73;
+
+    transform: translateY(-2px);
+}
+
+
+/* BACK BUTTON */
+
+.back-button {
+    padding: 11px 27px;
+
+    border: 1px solid #222;
+
+    border-radius: 25px;
+
+    background: white;
+
+    color: #222;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.back-button:hover {
+    background: #222;
+
+    color: white;
+}
+
+
+/* =========================
+   DETAILS PAGE
+========================= */
+
+#details {
+    display: none;
+
+    min-height: 100vh;
+
+    padding: 60px 10%;
+}
+
+#details-content {
+    max-width: 1100px;
+
+    margin: auto;
+}
+
+
+/* =========================
+   RESUME PAGE
+========================= */
+
+.resume-page {
+    width: 100%;
+
+    max-width: 1100px;
+
+    margin: auto;
+
+    display: flex;
+
+    background: white;
+
+    min-height: 850px;
+
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.12);
+}
+
+
+/* LEFT SIDE */
+
+.resume-left {
+    width: 32%;
+
+    min-height: 850px;
+
+    background: linear-gradient(
+        120deg,
+        #111111,
+        #2e2e2e,
+        #626262
+    );
+
+    color: white;
+
+    position: relative;
+
+    padding-top: 225px;
+}
+
+
+/* RESUME PHOTO */
+
+.resume-photo {
+    position: absolute;
+
+    top: 18px;
+
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    width: 220px;
+
+    height: 220px;
+
+    border-radius: 50%;
+
+    background: white;
+
+    padding: 6px;
+
+    border: 3px solid #222;
+
+    overflow: hidden;
+}
+
+.resume-photo img {
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    border-radius: 50%;
+}
+
+
+/* LEFT CONTENT */
+
+.resume-left-content {
+    padding: 20px 28px;
+}
+
+
+/* ABOUT */
+
+.resume-about {
+    margin-bottom: 30px;
+}
+
+.resume-about .resume-icon {
+    font-size: 22px;
+
+    margin-bottom: 10px;
+}
+
+.resume-about p {
+    font-size: 12px;
+
+    line-height: 1.55;
+
+    color: #eeeeee;
+}
+
+
+/* SIDE SECTIONS */
+
+.resume-side-section {
+    margin-bottom: 30px;
+}
+
+.resume-side-section h3 {
+    font-size: 20px;
+
+    margin-bottom: 15px;
+
+    color: white;
+
+    font-weight: 700;
+}
+
+.resume-side-section p {
+    font-size: 12px;
+
+    margin-bottom: 14px;
+
+    line-height: 1.4;
+
+    color: #eeeeee;
+
+    word-break: break-word;
+}
+
+.resume-side-section ul {
+    padding-left: 18px;
+}
+
+.resume-side-section li {
+    font-size: 12px;
+
+    margin-bottom: 7px;
+
+    color: #eeeeee;
+}
+
+
+/* RIGHT SIDE */
+
+.resume-right {
+    width: 68%;
+
+    background: white;
+
+    padding: 55px 65px;
+
+    color: #222;
+}
+
+.resume-right > h1 {
+    font-size: 35px;
+
+    font-weight: 800;
+
+    margin-bottom: 35px;
+
+    color: #222;
+}
+
+
+/* MAIN SECTIONS */
+
+.resume-main-section {
+    margin-bottom: 32px;
+}
+
+.resume-main-section > h2 {
+    font-size: 22px;
+
+    font-weight: 700;
+
+    margin-bottom: 20px;
+
+    color: #222;
+}
+
+
+/* EDUCATION TIMELINE */
+
+.resume-timeline {
+    position: relative;
+
+    margin-left: 10px;
+
+    padding-left: 25px;
+}
+
+.resume-timeline::before {
+    content: "";
+
+    position: absolute;
+
+    left: 3px;
+
+    top: 3px;
+
+    bottom: 0;
+
+    width: 2px;
+
+    background: #333;
+}
+
+.resume-timeline-item {
+    position: relative;
+
+    margin-bottom: 32px;
+
+    padding-left: 18px;
+}
+
+.resume-dot {
+    position: absolute;
+
+    width: 9px;
+
+    height: 9px;
+
+    background: #222;
+
+    border-radius: 50%;
+
+    left: -27px;
+
+    top: 4px;
+}
+
+.resume-timeline-content {
+    font-size: 12px;
+
+    line-height: 1.45;
+}
+
+.resume-timeline-content p {
+    margin-bottom: 5px;
+
+    color: #555;
+}
+
+.resume-timeline-content strong {
+    display: block;
+
+    font-size: 11px;
+
+    color: #333;
+}
+
+.resume-timeline-content h4 {
+    font-size: 14px;
+
+    margin-bottom: 5px;
+
+    color: #333;
+}
+
+.resume-timeline-content h5 {
+    font-size: 11px;
+
+    margin-bottom: 5px;
+
+    font-weight: 800;
+
+    color: #222;
+}
+
+
+/* ACHIEVEMENTS */
+
+.achievement-content {
+    display: flex;
+
+    align-items: flex-start;
+
+    margin-left: 10px;
+}
+
+.achievement-line {
+    width: 2px;
+
+    height: 70px;
+
+    background: #333;
+
+    margin-right: 20px;
+
+    position: relative;
+}
+
+.achievement-line::before {
+    content: "";
+
+    position: absolute;
+
+    width: 9px;
+
+    height: 9px;
+
+    background: #222;
+
+    border-radius: 50%;
+
+    left: -3px;
+
+    top: 0;
+}
+
+.achievement-content ul {
+    padding-left: 15px;
+}
+
+.achievement-content li {
+    font-size: 12px;
+
+    margin-bottom: 8px;
+
+    color: #333;
+}
+
+
+/* OBJECTIVE */
+
+.resume-objective {
+    margin-top: 35px;
+}
+
+.resume-objective p {
+    font-size: 13px;
+
+    line-height: 1.6;
+
+    text-align: justify;
+
+    color: #333;
+}
+
+
+/* RESUME BACK */
+
+.resume-back-button {
+    margin-top: 30px;
+
+    padding: 10px 25px;
+
+    border: none;
+
+    border-radius: 25px;
+
+    background: #222;
+
+    color: white;
+
+    font-size: 13px;
+
+    cursor: pointer;
+}
+
+.resume-back-button:hover {
+    background: #555;
+}
+
+
+/* =========================
+   BIODATA
+========================= */
+
+.biodata-page {
+    width: 100%;
+
+    max-width: 850px;
+
+    margin: auto;
+
+    padding: 28px 22px 24px;
+
+    background: #fff;
+
+    border: 2px solid #222;
+
+    color: #111;
+
+    font-family: "Times New Roman", Times, serif;
+}
+
+
+/* TITLE */
+
+.biodata-title {
+    width: fit-content;
+
+    min-width: 350px;
+
+    margin: auto;
+
+    padding: 3px 35px;
+
+    border-radius: 5px;
+
+    background: #e5e5e5;
+
+    color: #000;
+
+    text-align: center;
+
+    font-size: 42px;
+
+    line-height: 1.2;
+
+    font-weight: 700;
+}
+
+.biodata-title-line {
+    width: 180px;
+
+    height: 3px;
+
+    margin: 8px auto 28px;
+
+    background: #111;
+
+    border-radius: 2px;
+}
+
+
+/* SECTIONS */
+
+.biodata-section {
+    margin-bottom: 22px;
+}
+
+.biodata-section h2 {
+    margin: 0 0 12px;
+
+    padding: 4px 15px;
+
+    background: #d5d5d5;
+
+    border-radius: 4px;
+
+    color: #111;
+
+    font-size: 23px;
+
+    line-height: 1.2;
+
+    font-weight: 700;
+}
+
+
+/* PERSONAL LAYOUT */
+
+.biodata-personal-layout {
+    display: flex;
+
+    align-items: flex-start;
+
+    justify-content: space-between;
+
+    gap: 22px;
+
+    padding: 0 20px;
+}
+
+.biodata-fields {
+    flex: 1;
+
+    min-width: 0;
+}
+
+
+/* ROW */
+
+.biodata-row {
+    display: grid;
+
+    grid-template-columns: 165px 18px minmax(0, 1fr);
+
+    align-items: start;
+
+    column-gap: 8px;
+
+    padding: 3px 20px;
+
+    font-size: 19px;
+
+    line-height: 1.35;
+}
+
+.biodata-row strong {
+    font-weight: 700;
+}
+
+.biodata-row span {
+    text-align: center;
+
+    font-weight: 700;
+}
+
+.biodata-row p {
+    margin: 0;
+
+    overflow-wrap: anywhere;
+}
+
+
+/* BIODATA PHOTO */
+
+.biodata-photo {
+    flex: 0 0 145px;
+
+    width: 145px;
+
+    height: 172px;
+
+    margin: 2px 0 0 10px;
+
+    border: 1px solid #222;
+
+    border-radius: 3px;
+
+    overflow: hidden;
+
+    background: #eee;
+}
+
+.biodata-photo img {
+    display: block;
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    object-position: center top;
+}
+
+
+/* BIODATA BACK */
+
+.biodata-back-button {
+    display: inline-block;
+
+    margin: 18px 20px 0;
+
+    padding: 9px 22px;
+
+    border: 1px solid #111;
+
+    border-radius: 3px;
+
+    background: #222;
+
+    color: #fff;
+
+    font-size: 13px;
+
+    cursor: pointer;
+}
+
+.biodata-back-button:hover {
+    background: #555;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 1000px) {
+
+    .team-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 850px) {
+
+    .resume-page {
+        flex-direction: column;
+    }
+
+    .resume-left {
+        width: 100%;
+
+        min-height: auto;
+
+        padding-top: 190px;
+    }
+
+    .resume-right {
+        width: 100%;
+
+        padding: 40px 30px;
+    }
+
+    .resume-photo {
+        width: 175px;
+
+        height: 175px;
+    }
+
+    .resume-right > h1 {
+        font-size: 30px;
+    }
+}
+
+
+@media (max-width: 700px) {
+
+    .team-page {
+        padding: 50px 20px;
+    }
+
+    .team-container {
+        grid-template-columns: 1fr;
+    }
+
+    .team-header h1 {
+        font-size: 35px;
+    }
+
+    .profile-page {
+        padding: 30px 15px;
+    }
+
+    .profile-container {
+        padding: 40px 20px;
+    }
+
+    .profile-container h1 {
+        font-size: 30px;
+    }
+
+    .profile-main-photo {
+        width: 190px;
+        height: 190px;
+    }
+
+    #details {
+        padding: 25px 12px;
+    }
+
+    .biodata-page {
+        padding: 20px 12px;
+    }
+
+    .biodata-title {
+        min-width: 0;
+
+        width: 75%;
+
+        font-size: 32px;
+    }
+
+    .biodata-personal-layout {
+        flex-direction: column-reverse;
+
+        align-items: center;
+
+        padding: 0 8px;
+    }
+
+    .biodata-photo {
+        margin: 0 auto 12px;
+    }
+
+    .biodata-fields {
+        width: 100%;
+    }
+
+    .biodata-row {
+        grid-template-columns:
+            minmax(112px, 36%)
+            12px
+            minmax(0, 1fr);
+
+        column-gap: 5px;
+
+        padding: 4px 8px;
+
+        font-size: 16px;
+    }
+}
+
+
+@media (max-width: 500px) {
+
+    .resume-left {
+        padding-top: 170px;
+    }
+
+    .resume-left-content {
+        padding: 20px;
+    }
+
+    .resume-right {
+        padding: 35px 20px;
+    }
+
+    .resume-right > h1 {
+        font-size: 26px;
+    }
+
+    .resume-main-section > h2 {
+        font-size: 20px;
+    }
+
+    .resume-objective p {
+        font-size: 12px;
+    }
+}
